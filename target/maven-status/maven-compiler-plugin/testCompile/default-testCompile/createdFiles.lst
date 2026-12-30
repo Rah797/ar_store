@@ -1,0 +1,9 @@
+PageObjects\adminpage.class
+utilities\ExcelUtility.class
+testCases\TC002_admin.class
+PageObjects\loginpage.class
+testCases\TC001_LoginTest.class
+testCases\TC003_LoginDDT.class
+utilities\ExtentReportManager.class
+PageObjects\Basepage.class
+utilities\DataProviders.class
